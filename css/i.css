@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP&display=swap');
+:root{
+    --icolor01: #b2a59f;
+    --icolor02: #023459;
+    --icolor03: #1e646e;
+    --icolor04: #002c2f;
+    --icolor05: #91d4c2;
+    --icolor06: #45bb89;
+    --icolor07: #3d82ab;
+    --icolor08: #003853;
+}
+body{
+    font-family: "IBM Plex Sans JP", sans-serif;
+}

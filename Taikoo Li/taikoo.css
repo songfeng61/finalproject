@@ -1,0 +1,21 @@
+@charset "utf-8";
+#header {
+	width: 95%;
+	float: none;
+	margin-right: auto;
+	margin-left: auto;
+}
+#content {
+	width: 95%;
+	float: none;
+}
+#BigA {
+	width: 95%;
+	margin-right: auto;
+	margin-left: auto;
+	float: none;
+}
+#contL {
+}
+#contR {
+}

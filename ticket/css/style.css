@@ -1,0 +1,87 @@
+header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  top: 0;
+  z-index: 1;
+  background-color: rgb(184, 243, 219);
+}
+header div.logo {
+  display: flex;
+  align-items: center;
+  margin-left: 2rem;
+  margin-right: 1rem;
+}
+header div.logo img {
+  width: 10vw;
+  height: 10vw;
+}
+
+header div.logo1 img {
+  width: 13vw;
+  height: 8vw;
+}
+
+header nav {
+  flex: 2 1 400px;
+}
+header nav ul {
+  display: flex;
+  justify-content: space-around;
+  list-style: none;
+  padding: 0;        
+  margin: 0;
+}
+header nav ul li a {
+  color: #09777d;
+  text-decoration: none;
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+
+h3.border-left {
+  border-width: 5px !important;
+}
+
+img {
+  width: 100%;
+  height: auto;
+}
+
+.no-list-style {
+  list-style: none;
+  font-size: 120%;
+}
+
+/* timeline */
+.timeline-section {
+  position: relative;
+}
+.timeline-section::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 19%; 
+  width: 3px;
+  background-color: #28a745;
+}
+
+.timeline-pointer {
+  position: relative;
+}
+
+.timeline-pointer::after {
+  content: "";
+  position: absolute;
+  top: 20%;
+  bottom: 0;
+  left: 20%; /* 置中後向右+3px，不是真正的置中 */
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #fff;
+  border: 2px solid #28a745;
+  z-index: 1;
+}
+
